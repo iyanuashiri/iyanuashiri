@@ -24,5 +24,11 @@
 </template>
 
 <script setup>
+import { useHead } from '@vueuse/head'
 import { site } from '../data/site.js'
+
+useHead({
+  title: 'Projects | Iyanuoluwa Ajao',
+  meta: [{ name: 'description', content: 'Products: Examficient, Wintunity. Open source: Chaperone, StoryForge, DownloadSense, MeetHub.' }],
+})
 </script>

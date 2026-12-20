@@ -19,5 +19,11 @@
 </template>
 
 <script setup>
+import { useHead } from '@vueuse/head'
 import { site } from '../data/site.js'
+
+useHead({
+  title: 'Speaking | Iyanuoluwa Ajao',
+  meta: [{ name: 'description', content: 'Selected talks: O’Reilly, Responsible Tech Forum, AWS Gatherings, Conf42, PyCon Nigeria.' }],
+})
 </script>

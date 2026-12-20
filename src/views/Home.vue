@@ -66,5 +66,11 @@
 </template>
 
 <script setup>
+import { useHead } from '@vueuse/head'
 import { site } from '../data/site.js'
+
+useHead({
+  title: 'Iyanuoluwa Ajao | Senior AI/ML, Full-Stack & Cloud Engineer',
+  meta: [{ name: 'description', content: 'Senior AI/ML, Full-Stack and Cloud Engineer with 8+ years shipping eval-driven AI agents, full-stack apps, and AWS cloud systems.' }],
+})
 </script>

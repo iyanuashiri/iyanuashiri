@@ -44,7 +44,13 @@
 
 <script setup>
 import { reactive, ref } from 'vue'
+import { useHead } from '@vueuse/head'
 import { site } from '../data/site.js'
+
+useHead({
+  title: 'Contact | Iyanuoluwa Ajao',
+  meta: [{ name: 'description', content: 'Get in touch about client engineering, senior AI/ML roles, speaking, and advisory.' }],
+})
 
 const form = reactive({ name: '', email: '', message: '', company: '' })
 const status = ref('idle')

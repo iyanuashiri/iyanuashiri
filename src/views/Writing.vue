@@ -22,5 +22,11 @@
 </template>
 
 <script setup>
+import { useHead } from '@vueuse/head'
 import { site } from '../data/site.js'
+
+useHead({
+  title: 'Writing | Iyanuoluwa Ajao',
+  meta: [{ name: 'description', content: 'The Rise of AI Newsletter, DZone, AWS Builder Center, Hashnode, Medium, and personal Substack.' }],
+})
 </script>
