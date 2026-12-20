@@ -48,8 +48,8 @@ I created a pre-LLM era bot that processed and summarized content in real-time. 
 ## Speaking
 - [From AI Experiment to Business Results: Your First Production-Ready Agent | Arthurite Integrated — Agentic Power Webinar Series (Nov 2026)](https://www.youtube.com/watch?v=JeKsqXQW32w)
 - [Future-Proof: Breaking Into Tech and Building a Resilient Career in the Age of AI (Panelist) | TEK Tribe — TEKTalk (Nov 2026)](https://www.youtube.com/watch?v=Ub1UVWZhNLE)
-- Lessons Learned: Vibe Coding and Vibe Debugging with AI in Production Systems | Responsible Tech Forum (Feb 2026)
-- Coding with AI: The End of Software Development as We Know It | O'Reilly Media (2025) — 12,000+ sign-ups, 9,000+ live attendees
+- [Lessons Learned: Vibe Coding and Vibe Debugging with AI in Production Systems | Responsible Tech Forum — "Vibe Coding and What's Next" (Feb 20, 2026, Online)](https://www.meetup.com/responsible-tech/events/312978315/) — [session writeup](https://www.kaggle.com/writeups/deborahofzion/vibe-coding-and-whats-next)
+- [Coding with AI: The End of Software Development as We Know It | O'Reilly Media (May 12, 2025) — 12,000+ sign-ups, 9,000+ live attendees](https://www.oreilly.com/live-events/coding-with-ai-the-end-of-software-development-as-we-know-it/0642572171612/)
 - [Advancing Digital Mental Health: A Self-Experiment on Limiting Social Media Use (Poster Presentation) | Society for Digital Mental Health — 2025 Annual Meeting (Jun 2025)](https://www.youtube.com/watch?v=zB5tg3SSJsc)
 - [Scaling LLM Web Scrapers with AWS Lambda, EventBridge, and Bedrock | AWS Global Community Gatherings #6 (Apr 2025)](https://www.youtube.com/watch?v=M1bEAzBKxL4)
 - [Understanding the OWASP Top 10 for LLMs: Key Security Risks & Mitigations | AWS Cloud Security User Group – West Africa (Apr 2025)](https://www.youtube.com/watch?v=1F14R5nlJww)

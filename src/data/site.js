@@ -103,13 +103,16 @@ export const site = {
     },
     {
       title: 'Lessons Learned: Vibe Coding and Vibe Debugging with AI in Production Systems',
-      event: 'Responsible Tech Forum (Feb 2026)',
-      href: null,
+      event: 'Responsible Tech Forum — "Vibe Coding and What\u2019s Next" (Feb 20, 2026, Online)',
+      href: 'https://www.meetup.com/responsible-tech/events/312978315/',
+      links: [
+        { label: 'Session writeup', href: 'https://www.kaggle.com/writeups/deborahofzion/vibe-coding-and-whats-next' },
+      ],
     },
     {
       title: 'Coding with AI: The End of Software Development as We Know It',
-      event: "O'Reilly Media (2025) — 12,000+ sign-ups, 9,000+ live attendees",
-      href: null,
+      event: "O'Reilly Media (May 12, 2025) — 12,000+ sign-ups, 9,000+ live attendees",
+      href: 'https://www.oreilly.com/live-events/coding-with-ai-the-end-of-software-development-as-we-know-it/0642572171612/',
     },
     {
       title: 'Advancing Digital Mental Health: A Self-Experiment on Limiting Social Media Use (Poster Presentation)',

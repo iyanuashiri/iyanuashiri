@@ -8,8 +8,10 @@
           <span v-else>{{ s.title }}</span>
         </div>
         <div class="text-gray-600">{{ s.event }}</div>
-        <div v-if="s.href" class="mt-1">
-          <a :href="s.href" target="_blank" rel="noopener" class="font-normal text-base">Watch →</a>
+        <div v-if="s.href || s.links" class="mt-1 flex flex-wrap gap-4">
+          <a v-if="s.href && !s.links" :href="s.href" target="_blank" rel="noopener" class="font-normal text-base">Watch →</a>
+          <a v-if="s.href && s.links" :href="s.href" target="_blank" rel="noopener" class="font-normal text-base">Event →</a>
+          <a v-for="l in (s.links || [])" :key="l.href" :href="l.href" target="_blank" rel="noopener" class="font-normal text-base">{{ l.label }} →</a>
         </div>
       </li>
     </ul>
