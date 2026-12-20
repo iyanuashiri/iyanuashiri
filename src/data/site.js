@@ -142,5 +142,7 @@ export const site = {
       href: 'https://www.youtube.com/watch?v=5XSdD7KQuq4',
     },
   ],
-  email: 'ajaoiyanu@gmail.com',
+  // Contact goes through Formspree so no address ships in the client bundle.
+  // Create a free form at https://formspree.io and paste the endpoint below.
+  formspreeEndpoint: 'https://formspree.io/f/xezlypqm',
 }

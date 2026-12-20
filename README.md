@@ -81,7 +81,7 @@ I created a pre-LLM era bot that processed and summarized content in real-time. 
 
 ## Connect With Me
 - [LinkedIn](https://linkedin.com/in/iyanuoluwa-ajao)
-- Email: ajaoiyanu@gmail.com
+- Contact form: https://iyanuashiri.vercel.app/contact
 
 
 
