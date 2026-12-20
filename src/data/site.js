@@ -63,8 +63,8 @@ export const site = {
     },
     {
       name: 'Chaperone',
-      href: 'https://github.com/iyanuashiri/chaperone',
-      desc: 'Open-source tool that reduces social media usage while teaching vocabulary and simple maths through mindful interruptions.',
+      href: 'https://github.com/iyanuashiri/chaperone-project',
+      desc: 'Open-source browser extension for Chrome/Firefox and web that enforces self-set time limits and interrupts passive scrolling with adaptive speed-bump challenges.',
     },
     {
       name: 'StoryForge',
