@@ -24,7 +24,8 @@
       </button>
     </form>
     <p v-if="status === 'sent'" class="text-green-700 font-bold mb-12">Thanks — your message is on its way. I'll get back to you soon.</p>
-    <p v-if="status === 'error'" class="text-red-700 font-bold mb-12">Something went wrong sending that. Please try again, or reach me via LinkedIn below.</p>
+    <p v-if="status === 'error'" class="text-red-700 font-bold mb-2">Something went wrong sending that. Please try again, or reach me via LinkedIn below.</p>
+    <p v-if="status === 'error' && errorDetail" class="text-sm text-copy-secondary mb-12">Detail: {{ errorDetail }}</p>
     <p v-if="status === 'unconfigured'" class="mb-12 text-copy-secondary">Form endpoint not configured yet — set <code>formspreeEndpoint</code> in <code>src/data/site.js</code>.</p>
 
     <h2 class="font-bold text-2xl mb-6">Work With Me</h2>
@@ -47,6 +48,7 @@ import { site } from '../data/site.js'
 
 const form = reactive({ name: '', email: '', message: '', company: '' })
 const status = ref('idle')
+const errorDetail = ref('')
 
 async function send() {
   if (form.company) return // honeypot hit — pretend success
@@ -55,16 +57,35 @@ async function send() {
     return
   }
   status.value = 'sending'
+  errorDetail.value = ''
   try {
+    // FormData = simple request, no CORS preflight, most reliable with Formspree.
+    const data = new FormData()
+    data.append('name', form.name)
+    data.append('email', form.email)
+    data.append('_replyto', form.email)
+    data.append('_subject', `Website contact from ${form.name}`)
+    data.append('message', form.message)
     const res = await fetch(site.formspreeEndpoint, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ name: form.name, email: form.email, message: form.message }),
+      headers: { Accept: 'application/json' },
+      body: data,
     })
-    if (!res.ok) throw new Error(`Formspree responded ${res.status}`)
+    if (!res.ok) {
+      let detail = `HTTP ${res.status}`
+      try {
+        const errJson = await res.json()
+        detail = errJson?.errors?.map((e) => e.message).join(', ') || errJson?.error || detail
+      } catch {
+        /* non-JSON error body */
+      }
+      throw new Error(detail)
+    }
     status.value = 'sent'
     form.name = form.email = form.message = ''
-  } catch {
+  } catch (e) {
+    console.error('Contact form failed:', e)
+    errorDetail.value = e instanceof Error ? e.message : String(e)
     status.value = 'error'
   }
 }
