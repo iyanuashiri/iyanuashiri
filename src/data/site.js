@@ -117,12 +117,12 @@ export const site = {
     {
       title: 'Advancing Digital Mental Health: A Self-Experiment on Limiting Social Media Use (Poster Presentation)',
       event: 'Society for Digital Mental Health — 2025 Annual Meeting (Jun 2025)',
-      href: 'https://www.youtube.com/watch?v=zB5tg3SSJsc',
+      href: 'https://youtu.be/zB5tg3SSJsc?t=1155',
     },
     {
       title: 'Scaling LLM Web Scrapers with AWS Lambda, EventBridge, and Bedrock',
       event: 'AWS Global Community Gatherings #6 (Apr 2025)',
-      href: 'https://www.youtube.com/watch?v=M1bEAzBKxL4',
+      href: 'https://youtu.be/M1bEAzBKxL4?t=5134',
     },
     {
       title: 'Understanding the OWASP Top 10 for LLMs: Key Security Risks & Mitigations',
