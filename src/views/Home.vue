@@ -1,18 +1,18 @@
 <template>
   <div>
-    <div class="hero container-inner mx-auto flex flex-col sm:flex-row justify-between py-16">
-      <div class="text-4xl font-bold w-full sm:w-3/5 text-center sm:text-left">
+    <div class="hero container-inner mx-auto flex flex-col sm:flex-row justify-between pt-16 pb-6">
+      <div class="text-4xl font-bold w-full text-center sm:text-left">
         <div class="leading-tight text-copy-primary">{{ site.heroName }}</div>
         <div class="text-green-700 leading-tight text-2xl mt-2">{{ site.heroRole }}</div>
       </div>
     </div>
 
-    <div class="container-inner mx-auto my-8">
+    <div class="container-inner mx-auto mb-8">
       <p class="text-lg sm:text-xl text-copy-primary">{{ site.bio }}</p>
     </div>
 
     <div class="container-inner mx-auto my-12">
-      <h2 class="font-bold text-2xl mb-6">What I do</h2>
+      <h2 class="font-bold text-2xl mb-6">Focus Areas</h2>
       <div class="grid sm:grid-cols-3 gap-6 mb-12">
         <div v-for="p in site.pillars" :key="p.title" class="p-5 rounded border border-gray-200 bg-background-secondary">
           <div class="font-bold text-lg mb-2">{{ p.title }}</div>
@@ -34,7 +34,7 @@
     </div>
 
     <div class="container-inner mx-auto my-12">
-      <h2 class="font-bold text-2xl mb-6">Work With Me</h2>
+      <h2 class="font-bold text-2xl mb-6">Engagement</h2>
       <ul class="space-y-4 text-lg">
         <li v-for="w in site.workWithMe" :key="w.title" class="checkmark">
           <div class="font-bold">{{ w.title }}</div>

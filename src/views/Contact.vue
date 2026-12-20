@@ -4,7 +4,7 @@
     <p class="text-lg sm:text-xl mb-8">Want to work together or have any questions?</p>
 
     <h2 class="font-bold text-2xl mb-6">Send a message</h2>
-    <form @submit.prevent="send" class="mb-4 max-w-xl space-y-4">
+    <form @submit.prevent="send" class="mb-12 max-w-xl space-y-4">
       <div>
         <label class="block font-bold mb-1" for="name">Name</label>
         <input id="name" v-model="form.name" required placeholder="Your name" autocomplete="name" class="w-full bg-background-form rounded px-4 py-3 border border-border-color-primary shadow outline-none focus:border-green-700" />
@@ -28,7 +28,7 @@
     <p v-if="status === 'error' && errorDetail" class="text-sm text-copy-secondary mb-12">Detail: {{ errorDetail }}</p>
     <p v-if="status === 'unconfigured'" class="mb-12 text-copy-secondary">Form endpoint not configured yet — set <code>formspreeEndpoint</code> in <code>src/data/site.js</code>.</p>
 
-    <h2 class="font-bold text-2xl mb-6">Work With Me</h2>
+    <h2 class="font-bold text-2xl mb-6">Engagement</h2>
     <ul class="space-y-4 text-lg mb-10">
       <li v-for="w in site.workWithMe" :key="w.title" class="checkmark">
         <div class="font-bold">{{ w.title }}</div>

@@ -1,8 +1,8 @@
 <template>
   <div class="container-inner mx-auto py-16">
     <h1 class="text-3xl font-bold mb-8">Speaking</h1>
-    <ul class="space-y-8">
-      <li v-for="s in site.speaking" :key="s.title" class="checkmark">
+    <ul class="space-y-8 list-disc pl-6">
+      <li v-for="s in site.speaking" :key="s.title">
         <div class="font-bold text-lg">
           <a v-if="s.href" :href="s.href" target="_blank" rel="noopener">{{ s.title }}</a>
           <span v-else>{{ s.title }}</span>

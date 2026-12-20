@@ -59,17 +59,14 @@ export const site = {
     {
       name: 'DownloadSense',
       href: 'https://github.com/iyanuashiri/downloadsense',
+      buildNote: 'downloadsense',
       desc: 'Open-source desktop download watcher and passive Chrome Manifest V3 extension with a privacy-preserving, hash-only enrichment pipeline to flag malicious downloads with plain-language risk explanations.',
     },
     {
       name: 'Chaperone',
       href: 'https://github.com/iyanuashiri/chaperone-project',
+      buildNote: 'chaperone',
       desc: 'Open-source browser extension for Chrome/Firefox and web that enforces self-set time limits and interrupts passive scrolling with adaptive speed-bump challenges.',
-    },
-    {
-      name: 'StoryForge',
-      href: 'https://github.com/iyanuashiri/storyforge',
-      desc: 'Open-source storytelling project.',
     },
     {
       name: 'MeetHub',

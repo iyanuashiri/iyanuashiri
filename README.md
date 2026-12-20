@@ -2,7 +2,7 @@
 # Hello, I'm Iyanuoluwa Ajao 👋
 
 ## About Me
-I am a Senior AI/ML, Full-Stack (frontend and backend) and Cloud Engineer with over 8 years of experience building and scaling software, AI/ML systems, and AI Agents. My focus is post-training, AI safety, applied AI engineering, and research at Melstem. I am also an [AWS Community Builder](https://builder.aws.com/community/@iyanuashiri) (AI Engineering). I am the author of [The Rise of AI Newsletter](https://theriseofai.substack.com), where I explore AI's impact on startups, careers, and AI safety. Open source: [Chaperone](https://github.com/iyanuashiri/chaperone-project), [StoryForge](https://github.com/iyanuashiri/storyforge), [DownloadSense](https://github.com/iyanuashiri/downloadsense) and [MeetHub](https://github.com/iyanuashiri/meethub). 
+I am a Senior AI/ML, Full-Stack (frontend and backend) and Cloud Engineer with over 8 years of experience building and scaling software, AI/ML systems, and AI Agents. My focus is post-training, AI safety, applied AI engineering, and research at Melstem. I am also an [AWS Community Builder](https://builder.aws.com/community/@iyanuashiri) (AI Engineering). I am the author of [The Rise of AI Newsletter](https://theriseofai.substack.com), where I explore AI's impact on startups, careers, and AI safety. Open source: [Chaperone](https://github.com/iyanuashiri/chaperone-project), [DownloadSense](https://github.com/iyanuashiri/downloadsense) and [MeetHub](https://github.com/iyanuashiri/meethub). 
 
 ## Skills
 - Languages: JavaScript, Python, HTML, CSS
@@ -18,9 +18,6 @@ I am a Senior AI/ML, Full-Stack (frontend and backend) and Cloud Engineer with o
 
 ### [Chaperone Digital Well-being Chrome Extension](https://github.com/iyanuashiri/chaperone-project)
 I built an open-source tool that reduces social media usage while teaching vocabulary and simple maths using AI. I conducted a four-week self-experiment showing significant reductions in session duration and improved well-being metrics by building on research papers like Hunt et al., 2018; Kross et al., 2013. The extension disrupts passive scrolling through cognitive tasks that promote mindfulness and improved digital mental health. Built with JavaScript. 
-
-### [StoryForge](https://github.com/iyanuashiri/storyforge)
-Open-source storytelling project. Built with Python and JavaScript.
 
 ### [DownloadSense](https://github.com/iyanuashiri/downloadsense)
 Open-source desktop download watcher and passive Chrome Manifest V3 extension with a privacy-preserving, hash-only enrichment pipeline to flag malicious downloads with plain-language risk explanations.

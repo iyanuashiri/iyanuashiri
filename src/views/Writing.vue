@@ -1,13 +1,10 @@
 <template>
   <div class="container-inner mx-auto py-16">
     <h1 class="text-3xl font-bold mb-4">Writing</h1>
-    <p class="text-lg mb-8">
-      <a :href="site.newsletter.href" target="_blank" rel="noopener">{{ site.newsletter.name }}</a>
-      — {{ site.newsletter.desc }}
-    </p>
+    <p class="text-lg mb-8">Essays, newsletters, and hands-on technical articles across platforms — start with The Rise of AI, or pick your platform below.</p>
 
-    <ul class="text-lg sm:text-xl space-y-6">
-      <li v-for="w in site.writing" :key="w.label" class="checkmark">
+    <ul class="text-lg sm:text-xl space-y-6 list-disc pl-6">
+      <li v-for="w in site.writing" :key="w.label">
         <div>
           <a v-if="w.href" :href="w.href" target="_blank" rel="noopener">{{ w.label }}</a>
           <span v-else>{{ w.label }}</span>

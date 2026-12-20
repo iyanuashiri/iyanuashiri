@@ -8,7 +8,6 @@ export const createApp = ViteSSG(
   {
     routes,
     base: import.meta.env.BASE_URL,
-    includedRoutes: ['/', '/projects', '/writing', '/speaking', '/contact'],
   },
   ({ router }) => {
     router.beforeEach((to, from, next) => {
